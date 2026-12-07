@@ -174,6 +174,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.7);padding:60px 0 30px;}
 footer h4{color:#fff;font-size:.9rem;margin-bottom:16px;}
 footer a{color:rgba(255,255,255,.6);display:block;margin-bottom:10px;font-size:.9rem;}
 footer a:hover{color:#fff;}
+footer .brand img{filter:brightness(0) invert(1);}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
 @media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
 
