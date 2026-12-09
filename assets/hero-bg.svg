@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="1920" height="800">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1419"/>
+      <stop offset="50%" stop-color="#16273d"/>
+      <stop offset="100%" stop-color="#1a2332"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(89,157,220,0.05)" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="rgba(89,157,220,0.15)"/>
+    </pattern>
+  </defs>
+  
+  <rect width="1920" height="800" fill="url(#bgGrad)"/>
+  <rect width="1920" height="800" fill="url(#grid)"/>
+  <rect width="1920" height="800" fill="url(#dots)"/>
+  
+  <!-- Subtle tech accent shapes -->
+  <circle cx="1700" cy="150" r="120" fill="none" stroke="rgba(217,39,46,0.08)" stroke-width="2"/>
+  <circle cx="200" cy="600" r="80" fill="none" stroke="rgba(89,157,220,0.08)" stroke-width="2"/>
+  <path d="M 1500 500 L 1600 550 L 1550 600 Z" fill="rgba(89,157,220,0.03)"/>
+</svg>
