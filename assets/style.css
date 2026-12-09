@@ -1,4 +1,4 @@
-﻿:root{
+:root{
   --navy:#16273d;
   --navy-light:#1f3350;
   --red:#d9272e;
@@ -131,6 +131,85 @@ header{
   100%{transform:translateX(-50%);}
 }
 
+/* Proactive Section */
+.proactive-section{
+  background:#fff;
+  padding:90px 0;
+  border-bottom:1px solid var(--border);
+}
+.proactive-grid{
+  display:grid;
+  grid-template-columns:0.95fr 1.05fr;
+  gap:70px;
+  align-items:start;
+}
+.proactive-left h2{
+  font-size:clamp(1.8rem,3.2vw,2.5rem);
+  line-height:1.2;
+  margin-bottom:24px;
+  color:var(--navy);
+}
+.proactive-left p{
+  font-size:1.05rem;
+  line-height:1.65;
+  color:var(--muted);
+  margin-bottom:18px;
+}
+.proactive-cta-text{
+  font-weight:600;
+  color:var(--ink);
+  padding-left:20px;
+  border-left:3px solid var(--red);
+  margin-top:28px;
+}
+.proactive-right{
+  display:flex;
+  flex-direction:column;
+  gap:32px;
+}
+.proactive-principle{
+  padding:28px;
+  background:var(--bg);
+  border-left:4px solid var(--red);
+  border-radius:12px;
+  position:relative;
+  transition:all 0.3s ease;
+}
+.proactive-principle:hover{
+  background:#fff;
+  box-shadow:0 10px 30px -14px rgba(11,27,50,.15);
+  transform:translateX(4px);
+}
+.principle-number{
+  display:inline-block;
+  color:var(--red);
+  font-size:0.75rem;
+  font-weight:800;
+  letter-spacing:0.08em;
+  margin-bottom:10px;
+  text-transform:uppercase;
+}
+.proactive-principle h3{
+  font-size:1.3rem;
+  margin-bottom:12px;
+  color:var(--navy);
+}
+.proactive-principle p{
+  font-size:0.95rem;
+  line-height:1.6;
+  color:var(--muted);
+  margin-bottom:0;
+}
+@media (max-width:900px){
+  .proactive-grid{
+    grid-template-columns:1fr;
+    gap:50px;
+  }
+  .proactive-left h2{
+    font-size:1.8rem;
+  }
+}
+
 /* Grid cards */
 .grid{display:grid;gap:26px;}
 .grid-3{grid-template-columns:repeat(3,1fr);}
@@ -223,7 +302,7 @@ header{
 .price-card .amount span{font-size:1rem;font-weight:500;color:var(--muted);}
 .price-card ul{list-style:none;margin:22px 0;padding:0;flex:1;}
 .price-card li{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.92rem;color:var(--ink);}
-.price-card li::before{content:"âœ“";color:var(--red-dark);font-weight:800;}
+.price-card li::before{content:"✓";color:var(--red-dark);font-weight:800;}
 
 /* Case studies */
 .case-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);}
