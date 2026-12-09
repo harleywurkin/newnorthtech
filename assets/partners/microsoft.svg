@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23">
-  <path fill="#f25022" d="M0 0h11v11H0z"/>
-  <path fill="#00a4ef" d="M12 0h11v11H12z"/>
-  <path fill="#7fba00" d="M0 12h11v11H0z"/>
-  <path fill="#ffb900" d="M12 12h11v11H12z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 60" width="278" height="60">
+  <rect x="0" y="0" width="28" height="28" fill="#F25022"/>
+  <rect x="30" y="0" width="28" height="28" fill="#7FBA00"/>
+  <rect x="0" y="30" width="28" height="28" fill="#00A4EF"/>
+  <rect x="30" y="30" width="28" height="28" fill="#FFB900"/>
+  <text x="70" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#5E5E5E">Microsoft</text>
 </svg>
