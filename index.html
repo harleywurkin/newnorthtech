@@ -14,7 +14,7 @@
 
 <header>
   <div class="container nav">
-    <a href="index.html" class="brand"><img src="assets/logo.png" alt="New North Technology logo"></a>
+    <a href="index.html" class="brand"><img src="assets/logo.svg" alt="New North Technology logo"></a>
     <nav class="nav-links">
       <a href="index.html#services">Services</a>
       <a href="index.html#how-it-works">How It Works</a>
@@ -82,6 +82,37 @@
         <img src="assets/partners/ubiquiti.svg" alt="Ubiquiti" class="partner-logo">
         <img src="assets/partners/fortinet.svg" alt="Fortinet" class="partner-logo">
         <img src="assets/partners/cisco.svg" alt="Cisco" class="partner-logo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW PROACTIVE APPROACH SECTION -->
+<section class="proactive-section">
+  <div class="container">
+    <div class="proactive-grid">
+      <div class="proactive-left">
+        <h2>Waiting for IT problems to happen costs more than preventing them.</h2>
+        <p>Most small businesses only call IT when something breaks. By then, you've lost hours of productivity, risked data, and stressed your team.</p>
+        <p>Proactive IT management catches issues before they become emergencies — saving you time, money, and headaches.</p>
+        <p class="proactive-cta-text">New North Technology monitors, maintains, and secures your systems around the clock, so problems get fixed before your team even notices.</p>
+      </div>
+      <div class="proactive-right">
+        <div class="proactive-principle">
+          <div class="principle-number">01</div>
+          <h3>From reactive to proactive</h3>
+          <p>Businesses that only fix problems after they occur spend up to 3x more on IT and lose countless hours to downtime. Proactive monitoring stops issues before they impact your day.</p>
+        </div>
+        <div class="proactive-principle">
+          <div class="principle-number">02</div>
+          <h3>From fragmented to unified</h3>
+          <p>Your network, security, cloud tools, and devices work together — they should be managed together. One team, one strategy, zero fingerpointing between vendors.</p>
+        </div>
+        <div class="proactive-principle">
+          <div class="principle-number">03</div>
+          <h3>From expense to investment</h3>
+          <p>IT isn't just a cost to manage — it's the foundation that lets your team work efficiently, collaborate seamlessly, and serve customers without technical barriers.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -233,37 +264,41 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a href="index.html" class="brand" style="margin-bottom:14px;"><img src="assets/logo.png" alt="New North Technology logo" style="height:40px;"></a>
-        <p style="color:rgba(255,255,255,.55);max-width:300px;">Managed IT services for small businesses across Connecticut &mdash; remote and on-site.</p>
+        <a href="index.html" class="brand" style="margin-bottom:14px;"><img src="assets/logo.svg" alt="New North Technology logo" style="height:40px;"></a>
+        <p style="color:#8897a8;max-width:320px;">Managed IT, cybersecurity and cloud support for Connecticut small businesses.</p>
       </div>
       <div>
-        <h4>Explore</h4>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#how-it-works">How It Works</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="pricing.html#testimonials">Testimonials</a>
+        <h4 style="color:#fff;margin-bottom:12px;">Services</h4>
+        <a href="index.html#services" style="display:block;margin-bottom:8px;color:#8897a8;">Managed IT</a>
+        <a href="index.html#services" style="display:block;margin-bottom:8px;color:#8897a8;">Cybersecurity</a>
+        <a href="index.html#services" style="display:block;margin-bottom:8px;color:#8897a8;">Cloud & M365</a>
+        <a href="index.html#services" style="display:block;margin-bottom:8px;color:#8897a8;">Backup & Recovery</a>
       </div>
       <div>
-        <h4>Services</h4>
-        <a href="index.html#services">Managed IT Support</a>
-        <a href="index.html#services">Cybersecurity</a>
-        <a href="index.html#services">Cloud &amp; Microsoft 365</a>
-        <a href="index.html#services">Backup &amp; Recovery</a>
+        <h4 style="color:#fff;margin-bottom:12px;">Company</h4>
+        <a href="index.html#why-us" style="display:block;margin-bottom:8px;color:#8897a8;">Why Us</a>
+        <a href="pricing.html" style="display:block;margin-bottom:8px;color:#8897a8;">Pricing</a>
+        <a href="pricing.html#testimonials" style="display:block;margin-bottom:8px;color:#8897a8;">Testimonials</a>
+        <a href="#contact" style="display:block;margin-bottom:8px;color:#8897a8;">Contact</a>
       </div>
       <div>
-        <h4>Get in touch</h4>
-        <a href="tel:+18604828775">(860) 482-8775</a>
-        <a href="mailto:info@newnorthtech.com">info@newnorthtech.com</a>
-        <a href="#contact">Serving all of Connecticut</a>
+        <h4 style="color:#fff;margin-bottom:12px;">Get in touch</h4>
+        <p style="color:#8897a8;margin-bottom:8px;">📞 (860) 482-8775</p>
+        <p style="color:#8897a8;margin-bottom:8px;">✉️ info@newnorthtech.com</p>
+        <p style="color:#8897a8;">📍 Serving Connecticut</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 New North Technology LLC. All rights reserved.</span>
-      <span>Hartford, CT &middot; Remote &amp; on-site support</span>
+    <div style="border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding-top:24px;text-align:center;color:#8897a8;font-size:.87rem;">
+      &copy; 2024 New North Technology LLC. All rights reserved.
     </div>
   </div>
 </footer>
 
-<script src="assets/main.js"></script>
+<script>
+document.querySelector('.nav-toggle').addEventListener('click',function(){
+  document.querySelector('.nav-links').classList.toggle('show');
+});
+</script>
+
 </body>
 </html>
