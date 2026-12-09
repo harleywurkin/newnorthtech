@@ -1,4 +1,4 @@
-:root{
+﻿:root{
   --navy:#16273d;
   --navy-light:#1f3350;
   --red:#d9272e;
@@ -126,14 +126,10 @@ header{
 .partner-logo{
   height:42px;
   width:auto;
-  opacity:0.6;
-  filter:grayscale(100%);
+  opacity:1;
   transition:all 0.3s ease;
 }
-.partner-logo:hover{
-  opacity:1;
-  filter:grayscale(0%);
-}
+.partner-logo:hover{opacity:0.8;}
 @keyframes scroll{
   0%{transform:translateX(0);}
   100%{transform:translateX(-50%);}
@@ -231,7 +227,7 @@ header{
 .price-card .amount span{font-size:1rem;font-weight:500;color:var(--muted);}
 .price-card ul{list-style:none;margin:22px 0;padding:0;flex:1;}
 .price-card li{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.92rem;color:var(--ink);}
-.price-card li::before{content:"✓";color:var(--red-dark);font-weight:800;}
+.price-card li::before{content:"âœ“";color:var(--red-dark);font-weight:800;}
 
 /* Case studies */
 .case-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);}
