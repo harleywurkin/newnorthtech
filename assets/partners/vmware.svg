@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
   <defs>
     <linearGradient id="vmGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00B4E6"/>
       <stop offset="100%" stop-color="#0078D4"/>
     </linearGradient>
   </defs>
-  <text x="10" y="38" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="url(#vmGrad)">VMware</text>
+  
+  <!-- VMware wordmark (official gradient) -->
+  <text x="8" y="36" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="url(#vmGrad)">VMware</text>
 </svg>
